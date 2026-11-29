@@ -2,6 +2,8 @@
 
 Final Project Study Club Backend Basic — Kabinet Genesis KSM Veterantech UPNVJ 2026.
 
+## Link Video Presentasi : https://youtu.be/DlgG8aqFMJo
+
 ## Identitas Mentee
 - **Nama:** Muhammad Hamka Rifai
 - **NIM:** 2610501043
